@@ -32,6 +32,5 @@ here by anyone else would never be installed.
 
 RaySnip is copyright (c) 2026 bossshhh, all rights reserved. You may install
 and use it on your own computers, but not unpack, change or redistribute the
-installer. It includes third-party
-software under its own licences; see the `licenses` folder inside the
-installed app.
+installer. It includes third-party software under its own licences; see
+the `licenses` folder inside the installed app.
