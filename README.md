@@ -11,12 +11,33 @@ This repository holds releases only. There is no source code here.
 2. Download `RaySnip-setup-<version>.exe` and run it.
 
 It installs for your Windows user only (no administrator password) and can
-be removed in **Settings > Apps**. The installer is not code-signed yet, so
-Windows may say "Windows protected your PC": click **More info**, then
-**Run anyway**.
+be removed in **Settings > Apps**. The installer asks whether RaySnip should
+start when you sign in (ticked, so Print Screen always works); you can change
+that later in the tray menu.
 
 A purple icon appears in the notification area (it may be under the `^`
 arrow). Press **Print Screen** to take a screenshot.
+
+## Windows may warn you
+
+RaySnip is not code-signed yet. A code-signing certificate is a paid ID card
+for programs, and until RaySnip has one, Windows and your browser don't know
+who made it, so they play it safe:
+
+- **Your browser** may say the file "isn't commonly downloaded". In Edge,
+  click **...** next to the download, then **Keep** (and **Keep anyway**). In
+  Chrome, click **Keep**.
+- **Windows** may show a blue "Windows protected your PC" screen. Click
+  **More info**, then **Run anyway**. You only see this once.
+- **Smart App Control** (on some Windows 11 PCs) blocks programs that
+  aren't signed and has no "Run anyway" button, so RaySnip can't be
+  installed there yet. Turning Smart App Control off just for RaySnip isn't
+  worth it; this goes away once RaySnip is signed.
+
+The warning is about the missing signature, not about anything found in the
+file. If you want to be sure your download is the real one, compare it with
+the SHA-256 shown next to the file on the release page: in PowerShell, run
+`Get-FileHash .\RaySnip-setup-<version>.exe` and check the two match.
 
 ## Updates
 
