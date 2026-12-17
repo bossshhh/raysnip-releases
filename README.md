@@ -5,6 +5,22 @@ saves the screenshot and your markings together as one image.
 
 This repository holds releases only. There is no source code here.
 
+## What it does
+
+Press **Print Screen**, drag over part of the screen, and mark it up:
+
+- **Draw:** pen, line, arrow, rectangle, marker (highlighter) and text, in
+  any colour; the mouse wheel changes the size.
+- **Hide:** pixelate a password, an email or a face before you share.
+- **Fix:** drag a mark to a better spot, `Delete` it, double-click text to
+  change it; `Ctrl+Z` and `Ctrl+Y` undo and redo.
+- **Resize:** drag the squares on the edge of the selection.
+- **Keep it:** save as PNG (`Enter`), copy (`Ctrl+C`) or print (`Ctrl+P`).
+  The screenshot and your marks are saved together as one image.
+
+RaySnip remembers your last colour and size, and lives in the notification
+area until you quit it.
+
 ## Install
 
 1. Open the [latest release](https://github.com/bossshhh/raysnip-releases/releases/latest).
@@ -41,8 +57,10 @@ the SHA-256 shown next to the file on the release page: in PowerShell, run
 
 ## Updates
 
-Once installed, RaySnip checks this repository for new versions by itself
-and offers them in its tray menu. Nothing installs until you click.
+Once installed, RaySnip checks this repository for new versions by itself,
+shortly after it starts and then once a day, and offers them in its tray
+menu. Nothing installs until you click; then it installs and starts again by
+itself. **Check for updates** in the tray menu checks right away.
 
 Every installer here comes with a `.minisig` file: a signature made with the
 RaySnip release key, which never leaves the developer's computer. RaySnip
